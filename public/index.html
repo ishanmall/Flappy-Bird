@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <title>Flappy Bird 3D — Advanced Physics Edition</title>
+  <link rel="stylesheet" href="style.css" />
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://unpkg.com/three@0.164.1/build/three.module.js"
+      }
+    }
+  </script>
+</head>
+<body>
+  <canvas id="game-canvas"></canvas>
+
+  <div id="hud" aria-live="polite">
+    <div class="score-pill">
+      <span class="label">SCORE</span>
+      <span id="score-value">0</span>
+    </div>
+    <div class="score-pill">
+      <span class="label">BEST</span>
+      <span id="best-value">0</span>
+    </div>
+    <div class="score-pill accent-pill">
+      <span class="label">TIER</span>
+      <span id="tier-value">1</span>
+    </div>
+  </div>
+
+  <div id="wind-badge" class="wind-badge hidden">
+    <span id="wind-icon">▲</span>
+    <span id="wind-text">UPDRAFT</span>
+  </div>
+
+  <div id="overlay" class="overlay visible">
+    <div class="card">
+      <h1 id="overlay-title">Flappy Bird 3D</h1>
+      <p id="overlay-subtitle">Tap, click, or press <strong>Space</strong> to fly.<br/>Moving pipes, rotors &amp; wind gusts unlock as you score.</p>
+      <div id="final-stats" class="stats hidden">
+        <div class="stat-box">
+          <span>Score</span>
+          <strong id="final-score">0</strong>
+        </div>
+        <div class="stat-box">
+          <span>Best</span>
+          <strong id="final-best">0</strong>
+        </div>
+      </div>
+      <button id="start-btn" type="button">Play</button>
+    </div>
+  </div>
+
+  <script type="module" src="game.js"></script>
+</body>
+</html>
